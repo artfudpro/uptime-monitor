@@ -1,0 +1,3 @@
+# No third-party dependencies.
+# uptime-monitor uses only the Python 3 standard library (urllib, csv, json, argparse).
+# This file is intentionally empty so `pip install -r requirements.txt` still works.

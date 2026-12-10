@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs and runtime state
+logs/
+*.log
+*.state.json
+
+# Local config (keep the example, ignore your own)
+/config.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

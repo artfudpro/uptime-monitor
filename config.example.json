@@ -1,0 +1,10 @@
+{
+    "interval_seconds": 60,
+    "log_format": "csv",
+    "log_path": "logs/checks.csv",
+    "timeout_seconds": 10,
+    "urls": [
+        "https://example.com",
+        "https://github.com"
+    ]
+}
